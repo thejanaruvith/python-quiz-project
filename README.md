@@ -1,6 +1,3 @@
-# python-quiz-project
-Simple Python Quiz Game
-
 # Python Quiz Game
 
 ## Project Description
